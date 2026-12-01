@@ -4,7 +4,7 @@ A real-time chat app built with MERN + Socket.io — direct messages, group chat
 
 ![CI](https://github.com/kknsrn/chatnest/actions/workflows/ci.yml/badge.svg)
 
-**🔗 Live demo:** _coming soon_  
+**🔗 Live demo:** https://chatnest-c3y1.onrender.com  
 **📦 Repo:** https://github.com/kknsrn/chatnest
 
 > Hosted on a free tier — the first request after a while can take ~30–50 s while the server wakes up.
